@@ -1,0 +1,10 @@
+#ifndef _ADDRESS_MAP_
+#define _ADDRESS_MAP_
+
+#define LEDR_BASE 0xFF200000
+#define HEX1_BASE 0xFF200020
+#define HEX2_BASE 0xFF200030
+#define SLIDER_BASE 0xFF200040
+#define KEY_BASE 0xFF200050
+
+#endif
